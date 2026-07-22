@@ -1,7 +1,9 @@
-import Hero from "./Components/Hero";
-import Features from "./Components/Features";
-import LearningAssurance from "./Components/LearningAssurance";
-import AboutUniversity from "./Components/AboutUniversity";
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import LearningAssurance from "./components/LearningAssurance";
+import AboutUniversity from "./components/AboutUniversity";
+import Programs from "./components/Programs";
+import WhyChoose from "./components/WhyChoose";
 
 function App() {
   return (
@@ -10,6 +12,8 @@ function App() {
       <Features />
       <LearningAssurance />
       <AboutUniversity />
+      <Programs />
+      <WhyChoose />
     </>
   );
 }
