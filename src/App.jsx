@@ -1,21 +1,43 @@
-import Hero from "./components/Hero";
-import Features from "./components/Features";
-import LearningAssurance from "./components/LearningAssurance";
-import AboutUniversity from "./components/AboutUniversity";
-import Programs from "./components/Programs";
-import WhyChoose from "./components/WhyChoose";
+import React from "react";
 
-function App() {
+import Hero from "./Components/Hero";
+import Features from "./Components/Features";
+import LearningAssurance from "./Components/LearningAssurance";
+import AboutUniversity from "./Components/AboutUniversity";
+import Programs from "./Components/Programs";
+import Journey from "./Components/Journey";
+import WhyChoose from "./Components/WhyChoose";
+import Rankings from "./Components/Rankings";
+import Footer from "./Components/Footer";
+
+import "./App.css";
+import FAQ from "./Components/FAQ.JSX";
+
+const App = () => {
   return (
-    <>
+    <div className="overflow-x-hidden bg-white">
+
       <Hero />
+
       <Features />
+
       <LearningAssurance />
+
       <AboutUniversity />
+
       <Programs />
+
+      <Journey />
+
       <WhyChoose />
-    </>
+
+      <Rankings />
+      <FAQ />
+
+      <Footer />
+
+    </div>
   );
-}
+};
 
 export default App;

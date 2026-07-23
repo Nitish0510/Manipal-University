@@ -1,5 +1,6 @@
 import React from "react";
 import campus from "../assets/manipal.jpg";
+import logo from "../assets/manipal-logo.png";
 
 const Hero = () => {
   return (
@@ -13,9 +14,9 @@ const Hero = () => {
 
             <div className="inline-flex items-center gap-3 bg-white px-6 py-3 rounded-full shadow-lg">
               <img
-                src="https://upload.wikimedia.org/wikipedia/en/6/61/Manipal_University_logo.png"
+                src={logo}
                 alt="logo"
-                className="h-10"
+                className="h-10 rounded-lg"
               />
 
               <div>
