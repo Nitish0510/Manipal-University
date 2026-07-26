@@ -4,7 +4,7 @@ import Hero from "./Components/Hero";
 import Features from "./Components/Features";
 import LearningAssurance from "./Components/LearningAssurance";
 import AboutUniversity from "./Components/AboutUniversity";
-import Programs from "./Components/Programs";
+import Programs from "./Components/programs"
 import Journey from "./Components/Journey";
 import WhyChoose from "./Components/WhyChoose";
 import Rankings from "./Components/Rankings";
