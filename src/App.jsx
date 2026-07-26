@@ -9,7 +9,7 @@ import Journey from "./Components/Journey";
 import WhyChoose from "./Components/WhyChoose";
 import Rankings from "./Components/Rankings";
 import Footer from "./Components/Footer";
-import FAQ from "./Components/faq";
+import FAQ from "./Components/FAQ";
 
 const App = () => {
   return (
